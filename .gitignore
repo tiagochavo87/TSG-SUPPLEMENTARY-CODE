@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Excel lock/temp files
+~$*.xlsx
+~$*.xls
+
+# Large generated tables (regenerate from the pipeline)
+cnv_recurrence_by_segmentid_exact__*.tsv
+PIPELINE_RESULTS__COMPILADO__*.txt
+
+# OS
+.DS_Store
+Thumbs.db
